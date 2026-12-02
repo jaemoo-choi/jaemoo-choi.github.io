@@ -710,6 +710,22 @@ html.transition *:after {
   font-size: 0.98rem;
   color: #444;
 }
+.projects-selected .psub {
+  margin: 1.1rem 0 0 0;
+  font-weight: 700;
+  color: var(--global-theme-color);
+}
+.projects-selected .ptitle {
+  font-weight: 600;
+  color: var(--global-theme-color);
+}
+.projects-selected .pitem-head .pref {
+  white-space: normal;
+}
+.projects-selected .porg {
+  color: var(--global-theme-color);
+  font-weight: 600;
+}
 
 // Keyword highlights in the about-page introduction
 .kw-model {
